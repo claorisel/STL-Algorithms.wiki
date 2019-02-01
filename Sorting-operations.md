@@ -1,4 +1,6 @@
 [std::sort](#sort)
+[std::partial_sort](#partial_sort)
+[std::nth_element](#nth_element)
 
 ## Алгоритмы сортировки
 Все рассматриваемые функции сортировки могут одним из параметров принимать компаратор. 
@@ -107,7 +109,8 @@ void sort_algo()
 }
 ```
 
-### [`std::partial_sort`](https://en.cppreference.com/w/cpp/algorithm/partial_sort)
+### partial_sort
+[`std::partial_sort`](https://en.cppreference.com/w/cpp/algorithm/partial_sort)
 ### Частичная сортировка
 Если возникла необходимость найти 3 первых наименьших элемента последовательности в порядке возрастания или первая половина последовательности должна содержать отсортированную часть наибольших элементов, для этих целей можно воспользоваться `std::partial_sort`
 
@@ -140,7 +143,8 @@ after partial_sort :
 0 1 2 7 8 6 5 9 4 3 
 ```
 
-### [`std::nth_element`](https://en.cppreference.com/w/cpp/algorithm/nth_element)
+### std::nth_element
+[`std::nth_element`](https://en.cppreference.com/w/cpp/algorithm/nth_element)
 
 [Основные определения:](https://en.cppreference.com/w/cpp/algorithm/nth_element)
 ```cpp
