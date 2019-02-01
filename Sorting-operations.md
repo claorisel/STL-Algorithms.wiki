@@ -1,6 +1,6 @@
-[std::sort](#sort)
-[std::partial_sort](#partial_sort)
-[std::nth_element](#nth_element)
+[std::sort](#sort) <br>
+[std::partial_sort](#partial_sort) <br>
+[std::nth_element](#nth_element) <br>
 
 ## Алгоритмы сортировки
 Все рассматриваемые функции сортировки могут одним из параметров принимать компаратор. 
