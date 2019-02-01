@@ -1,4 +1,4 @@
-[std::partition](#partition)
+[std::partition](#partition) <br>
 [std::partition_point](#partition_point)
 
 ### partition
