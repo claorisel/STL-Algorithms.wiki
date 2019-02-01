@@ -143,7 +143,7 @@ after partial_sort :
 0 1 2 7 8 6 5 9 4 3 
 ```
 
-### std::nth_element
+### nth_element
 [`std::nth_element`](https://en.cppreference.com/w/cpp/algorithm/nth_element)
 
 [Основные определения:](https://en.cppreference.com/w/cpp/algorithm/nth_element)
